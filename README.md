@@ -1,10 +1,15 @@
-<div align="center">
+<div align="center" style="backgroundColor: red;">
   
-  # 🚀 Avance Criative Tech
+  # 🚀 Avance Criative Tech <img width="80" height="100" alt="lumi" src="https://github.com/user-attachments/assets/31a2b62e-8d9a-47a9-bec6-380081446836" />
 
 </div>
 
 <img align="center" width="1152" height="648" alt="Teste" src="https://github.com/user-attachments/assets/5e7c9ffe-7718-4a77-89d7-b2b240c9b4a1" />
+
+
+<img width="80" height="100" alt="lumi4" src="https://github.com/user-attachments/assets/ba3684a5-3405-454c-ad7c-abe4e409d3e0" />
+<img width="80" height="100" alt="lumi2" src="https://github.com/user-attachments/assets/cb80ca51-86a4-4302-93b4-5af13a540648" />
+
 
 <br/>
 <br/>
@@ -14,8 +19,9 @@
 Somos movidos por dados, performance e boas experiências — tanto para usuários quanto para equipes de desenvolvimento.
 
 ---
-
-## 💡 O que fazemos
+<div>
+  
+## 💡 O que fazemos <img width="60" height="80" style="margin-top: 100px;" alt="lumi3" src="https://github.com/user-attachments/assets/5e9f0af3-6fa7-4ce8-be72-a521aab04304" />
 
 ### 📈 Marketing Digital
 - Gestão de tráfego pago (Google Ads, Meta Ads)
@@ -53,7 +59,7 @@ Algumas das tecnologias que utilizamos no dia a dia:
 - **Marketing:** Google Ads, Meta Ads, Google Analytics
 
 ---
-
+</div>
 ## 📂 Sobre este GitHub
 
 Este espaço é utilizado para:
@@ -65,6 +71,7 @@ Este espaço é utilizado para:
 - Projetos de clientes (quando aplicável)
 
 > ⚠️ Alguns repositórios podem ser privados por conterem informações estratégicas ou dados sensíveis.
+
 
 ---
 
@@ -81,9 +88,9 @@ Se você faz parte da equipe:
 
 ## 📬 Contato
 
-🌐 **Site:** em breve  
-📧 **E-mail:** contato@avancecriativetech.com *(exemplo)*  
-💼 **LinkedIn:** em breve  
+🌐 **Site:** _em breve_    
+📧 **E-mail:** avance.criative@gmail.com  
+💼 **LinkedIn:** _em breve_  
 
 ---
 
